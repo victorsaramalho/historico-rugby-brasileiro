@@ -1,0 +1,199 @@
+motivo,coluna,antes,depois,ocorrencias
+"ITA com origem RJ é o Ita, do Rio de Janeiro",time,ITA,Ita,3
+"Mamutes de Lorena, time da USP",time,Mamute Lorena,Mamutes Lorena,2
+"Mamutes de Lorena, time da USP",time,Mamutes,Mamutes Lorena,1
+"Sanfran = Direito USP",time,Direito USP (San Fran) / FMU,Direito USP / FMU,4
+"Sanfran = Direito USP, no Largo São Francisco",time,Direito USP (San Fran),Direito USP,37
+acento ou pontuação,time,Antiqua,Antíqua,98
+acento ou pontuação,time,Anhembi Morumbi,Anhembi-Morumbi,34
+acento ou pontuação,time,El Shaddai,El-Shaddai,22
+acento ou pontuação,time,FEA Odonto,FEA/Odonto,13
+acento ou pontuação,time,LAP PUCCAMP,LAP / PUCCAMP,8
+acento ou pontuação,time,"Brasil ""Amarelo""",Brasil Amarelo,5
+acento ou pontuação,time,"Brasil ""Verde""",Brasil Verde,5
+acento ou pontuação,time,Unisantanna,UniSant'Anna,5
+acento ou pontuação,time,St Leonard’s College,St Leonard's College,4
+acento ou pontuação,time,Fea Odonto,FEA/Odonto,4
+acento ou pontuação,time,Japuaçú,Japuaçu,4
+acento ou pontuação,time,St John’s School,St John's School,3
+acento ou pontuação,time,Varzea grande,Várzea Grande,3
+acento ou pontuação,time,Galícia PRINDS,Galícia/PRINDS,3
+acento ou pontuação,time,Rio Rugby / UFRJ,Rio Rugby/UFRJ,3
+acento ou pontuação,time,Mackenzie / FEI,Mackenzie/FEI,3
+acento ou pontuação,time,Pasteur / Poli,Pasteur/Poli,2
+acento ou pontuação,time,SPAC / Engenharia Mackenzie,SPAC/Engenharia Mackenzie,2
+acento ou pontuação,time,Colégio São Luis B,Colégio São Luís B,2
+acento ou pontuação,time,Equipe ‘Old Fashioned’ do Old Mackay Rugby,Equipe ‘Old Fashioned' do Old Mackay Rugby,2
+acento ou pontuação,time,Upaon Açu,Upaon-Açu,2
+acento ou pontuação,time,QUENIA,Quênia,2
+acento ou pontuação,time,"Argentina ""Azul""",Argentina Azul,2
+acento ou pontuação,time,Grâ-Bretanha,Grã-Bretanha,2
+acento ou pontuação,time,UniSantanna,UniSant'Anna,2
+acento ou pontuação,time,Tornados Indaiatuba / Bugios,Tornados Indaiatuba/Bugios,2
+acento ou pontuação,time,Anhembi-Morumbi / UFABC,Anhembi Morumbi / UFABC,2
+acento ou pontuação,time,Galícia Orixás,Galícia/Orixás,2
+acento ou pontuação,time,SESI Jacareí,SESI/Jacareí,2
+acento ou pontuação,time,President’s XV,President's XV,1
+acento ou pontuação,time,Pheysey’s XV,Pheysey's XV,1
+acento ou pontuação,time,Pueyrredon RC,Pueyrredón RC,1
+acento ou pontuação,time,The British School’s Old Boys Club,The British School's Old Boys Club,1
+acento ou pontuação,time,St Paul's,St. Paul's,1
+acento ou pontuação,time,St Hilda’s College,St Hilda's College,1
+acento ou pontuação,time,Arariboia,Araribóia,1
+acento ou pontuação,time,"Argentina ""Rojo""",Argentina Rojo,1
+acento ou pontuação,time,Jacarei B,Jacareí B,1
+acento ou pontuação,time,PUC;/FGV,PUC / FGV,1
+acento ou pontuação,time,FFLCH/EACH,FFLCH / EACH,1
+acento ou pontuação,time,Demonios de Maxwell,Demônios de Maxwell,1
+acento ou pontuação,time,PUC/FGV,PUC / FGV,1
+acento ou pontuação,time,Melina/Cuiabá,Melina / Cuiabá,1
+acento ou pontuação,time,Ílhabela,Ilhabela,1
+acento ou pontuação,time,Circulo de Ténis,Circulo de Tenis,1
+acento ou pontuação,time,FECAP / Cáspér Líbero,FECAP / Cásper Líbero,1
+acento ou pontuação,time,Band USP,BandUSP,1
+"acento, maiúscula ou pontuação",fase,1ª fase,1a fase,505
+"acento, maiúscula ou pontuação",local,CT Ange Guimerá,CT Ange Guimera,218
+"acento, maiúscula ou pontuação",fase,FINAL,Final,157
+"acento, maiúscula ou pontuação",campeonato,Super Sevens - 1ª divisão,Super Sevens - 1a divisão,98
+"acento, maiúscula ou pontuação",local,Clube de campo do Palmeiras,Clube de Campo do Palmeiras,91
+"acento, maiúscula ou pontuação",fase,Pontos Corridos,Pontos corridos,52
+"acento, maiúscula ou pontuação",campeonato,Super Sevens - 2ª divisão,Super Sevens - 2a divisão,42
+"acento, maiúscula ou pontuação",fase,2a fase,2ª fase,40
+"acento, maiúscula ou pontuação",fase,1a Fase,1a fase,38
+"acento, maiúscula ou pontuação",campeonato,Paulista Adulto - 1ª divisão,Paulista Adulto - 1a divisão,37
+"acento, maiúscula ou pontuação",campeonato,Brasileiro - 1ª divisão,Brasileiro - 1a divisão,35
+"acento, maiúscula ou pontuação",campeonato,Paulista Adulto - 2ª divisão,Paulista Adulto - 2a divisão,34
+"acento, maiúscula ou pontuação",fase,semifinal bronze,Semifinal Bronze,25
+"acento, maiúscula ou pontuação",cidade,Brasilia,Brasília,24
+"acento, maiúscula ou pontuação",campeonato,Paulista Adulto - 3ª divisão,Paulista Adulto - 3a divisão,19
+"acento, maiúscula ou pontuação",campeonato,Lopar Sevens,LOPAR Sevens,12
+"acento, maiúscula ou pontuação",cidade,Píndamonhangaba,Pindamonhangaba,12
+"acento, maiúscula ou pontuação",campeonato,Torneio Seven-a-Side Interclubes,Torneio Seven-a-side Interclubes,10
+"acento, maiúscula ou pontuação",campeonato,Paulista Universitario - 1a divisão,Paulista Universitário - 1a divisão,10
+"acento, maiúscula ou pontuação",local,Paraná esporte,Paraná Esporte,10
+"acento, maiúscula ou pontuação",campeonato,Paulista Universitario - 2a divisão,Paulista Universitário - 2a divisão,8
+"acento, maiúscula ou pontuação",cidade,Rosário,Rosario,6
+"acento, maiúscula ou pontuação",fase,Semifinal - ida,Semifinal - Ida,6
+"acento, maiúscula ou pontuação",fase,Semifinal - volta,Semifinal - Volta,6
+"acento, maiúscula ou pontuação",cidade,buenos aires,Buenos Aires,5
+"acento, maiúscula ou pontuação",local,Estadio Ícaro de Castro Melo,Estádio Ícaro de Castro Melo,5
+"acento, maiúscula ou pontuação",fase,final,Final,5
+"acento, maiúscula ou pontuação",fase,Turno Único,Turno único,5
+"acento, maiúscula ou pontuação",fase,fiNAL,Final,4
+"acento, maiúscula ou pontuação",local,CepeUsp,CEPEUSP,4
+"acento, maiúscula ou pontuação",fase,semana 3,Semana 3,4
+"acento, maiúscula ou pontuação",local,Estadio Heróes de Curupayty,Estadio Héroes de Curupayty,4
+"acento, maiúscula ou pontuação",cidade,VInhedo,Vinhedo,4
+"acento, maiúscula ou pontuação",fase,Quartas de final bronze,Quartas de final Bronze,4
+"acento, maiúscula ou pontuação",cidade,São ROque,São Roque,3
+"acento, maiúscula ou pontuação",fase,Quadrangular Final,Quadrangular final,3
+"acento, maiúscula ou pontuação",local,Estádio Heroes de Curupayty,Estadio Héroes de Curupayty,3
+"acento, maiúscula ou pontuação",fase,rodada 4,Rodada 4,3
+"acento, maiúscula ou pontuação",local,UnB,UNB,3
+"acento, maiúscula ou pontuação",fase,Triangular final,Triangular Final,3
+"acento, maiúscula ou pontuação",local,Hipodromo de Rosario,Hipódromo de Rosario,3
+"acento, maiúscula ou pontuação",campeonato,Paulista adulto - 2a divisão,Paulista Adulto - 2a divisão,3
+"acento, maiúscula ou pontuação",local,Semel,SEMEL,2
+"acento, maiúscula ou pontuação",fase,semifinal,Semifinal,2
+"acento, maiúscula ou pontuação",cidade,Santa Bárbara D'Oeste,Santa Bárbara d'Oeste,2
+"acento, maiúscula ou pontuação",campeonato,Gaúcho - 2a divisão,Gaúcho - 2ª divisão,2
+"acento, maiúscula ou pontuação",local,Amocan,AMOCAN,2
+"acento, maiúscula ou pontuação",local,Tourist Park hotel,Tourist Park Hotel,2
+"acento, maiúscula ou pontuação",fase,QUARTAS DE FINAL,Quartas de final,2
+"acento, maiúscula ou pontuação",fase,SEMIFINAL,Semifinal,2
+"acento, maiúscula ou pontuação",fase,semana 1,Semana 1,2
+"acento, maiúscula ou pontuação",campeonato,Catarinense sub 19,Catarinense Sub 19,2
+"acento, maiúscula ou pontuação",campeonato,Torneio Seven a side interclubes,Torneio Seven a side Interclubes,1
+"acento, maiúscula ou pontuação",local,Unicamp,UNICAMP,1
+"acento, maiúscula ou pontuação",local,campo Municipal,Campo Municipal,1
+"acento, maiúscula ou pontuação",local,Sismi,SISMI,1
+"acento, maiúscula ou pontuação",fase,dISPUTA 5º lugar,Disputa 5º lugar,1
+"acento, maiúscula ou pontuação",local,Estádio do pinhão,Estádio do Pinhão,1
+"acento, maiúscula ou pontuação",local,Campo das dunas,Campo das Dunas,1
+"acento, maiúscula ou pontuação",campeonato,amistoso,Amistoso,1
+"acento, maiúscula ou pontuação",local,cAMPO do Balneário,Campo do Balneário,1
+"acento, maiúscula ou pontuação",fase,disputa 5º lugar,Disputa 5º lugar,1
+"acento, maiúscula ou pontuação",local,Estádio do Pacaembú,Estádio do Pacaembu,1
+"acento, maiúscula ou pontuação",local,Sesi,SESI,1
+"acento, maiúscula ou pontuação",local,Campo do PortinhO,Campo do Portinho,1
+"acento, maiúscula ou pontuação",fase,rodada 2,Rodada 2,1
+"acento, maiúscula ou pontuação",fase,rodada 3,Rodada 3,1
+"acento, maiúscula ou pontuação",fase,Jogo 2,jogo 2,1
+"acento, maiúscula ou pontuação",fase,Final - Jogo 2,Final - jogo 2,1
+"acento, maiúscula ou pontuação",fase,Final - Jogo 1,Final - jogo 1,1
+"acento, maiúscula ou pontuação",fase,Fase Preliminar,Fase preliminar,1
+"acento, maiúscula ou pontuação",local,Estadio Germán Becker,Estádio Germán Becker,1
+"acento, maiúscula ou pontuação",cidade,Goiãnia,Goiânia,1
+"acento, maiúscula ou pontuação",local,Club Atletico San Isidro,Club Atlético San Isidro,1
+"campeão brasileiro de 1970 (2ª div.) e 1971 (1ª div.) na aba de campeões: é o São Paulo Barbarians RFC dos anos 70, que joga o Brasileiro de 1970 a 1978",time,São Paulo Barbarians,São Paulo Barbarians RFC,2
+erro de digitação,time,Trinindad e Tobago,Trinidad e Tobago,5
+erro de digitação,time,Demônios de Mawxell,Demônios de Maxwell,2
+erro de digitação,time,Guiacurus,Guaicurus,1
+erro de digitação,time,UFABAC,UFABC,1
+erro de digitação; SP Vale = Vale do Paraíba,time,Selação SP Vale,Seleção SP Vale,2
+maiúsculas e minúsculas,time,Golden Caps,Golden CAPS,10
+maiúsculas e minúsculas,time,NIterói,Niterói,8
+maiúsculas e minúsculas,time,Insper,INSPER,4
+maiúsculas e minúsculas,time,UniRio,UNIRIO,3
+maiúsculas e minúsculas,time,UniFOA,UNIFOA,3
+maiúsculas e minúsculas,time,Porto Seguro sub 19,Porto Seguro Sub 19,3
+maiúsculas e minúsculas,time,FEDERAL B,Federal B,2
+maiúsculas e minúsculas,time,Unisinos,UNISINOS,2
+maiúsculas e minúsculas,time,UNINASSAU,Uninassau,2
+maiúsculas e minúsculas,time,UniNassau,Uninassau,2
+maiúsculas e minúsculas,time,PUMA,Puma,2
+maiúsculas e minúsculas,time,Unicamp,UNICAMP,2
+maiúsculas e minúsculas,time,Tigres de bengala,Tigres de Bengala,2
+maiúsculas e minúsculas,time,Varginha b,Varginha B,1
+maiúsculas e minúsculas,time,BRASIL B,Brasil B,1
+maiúsculas e minúsculas,time,Uruguai sub 18,Uruguai Sub 18,1
+maiúsculas e minúsculas,time,NiteróI,Niterói,1
+"no Paulista Feminino é o combinado da Poli com o time feminino USP",time,Poli USP,Poli / USP,1
+"no feminino é sempre Leoas de Paraisópolis, mesmo antes de o time usar o nome",time,Leões de Paraisópolis,Leoas de Paraisópolis,395
+"no feminino é sempre Leoas de Paraisópolis, mesmo antes de o time usar o nome",time,Poli / Leões de Paraisópolis,Poli / Leoas de Paraisópolis,10
+"no feminino é sempre Leoas de Paraisópolis, mesmo antes de o time usar o nome",time,LUS (Leões de Paraisópolis / URA/ SPAC),LUS (Leoas de Paraisópolis / URA / SPAC),7
+"no feminino é sempre Leoas de Paraisópolis, mesmo antes de o time usar o nome",time,Leões da Paraisópolis,Leoas de Paraisópolis,5
+"nome conforme a competição (estadual, nacional ou de clube)",time,Medicina USP,Medicina,355
+"nome conforme a competição (estadual, nacional ou de clube)",time,FEA USP,FEA,44
+"nome conforme a competição (estadual, nacional ou de clube)",time,Farmácia USP,Farmácia,30
+"nome conforme a competição (estadual, nacional ou de clube)",time,Engenharia Mackenzie,Engenharia,30
+"nome conforme a competição (estadual, nacional ou de clube)",time,Medicina USP B,Medicina B,13
+nome conforme a competição (universitária),time,Poli,Poli USP,166
+nome conforme a competição (universitária),time,FFLCH,FFLCH USP,89
+nome conforme a competição (universitária),time,EACH,EACH USP,53
+nome conforme a competição (universitária),time,FEA,FEA USP,37
+nome conforme a competição (universitária),time,Medicina,Medicina USP,31
+nome conforme a competição (universitária),time,ECA,ECA USP,11
+nome conforme a competição (universitária),time,Farmácia,Farmácia USP,11
+nome conforme a competição (universitária),time,Poli B,Poli USP B,9
+nome conforme a competição (universitária),time,Medicina B,Medicina USP B,8
+nome conforme a competição (universitária),time,FAU,FAU USP,8
+nome conforme a competição (universitária),time,EACH B,EACH USP B,4
+nome conforme a competição (universitária),time,Odonto,Odonto USP,1
+nome conforme a competição (universitária),time,FEA B,FEA USP B,1
+"provável erro de digitação; os dois são femininos",time,Gorilla,Gorillas,2
+sigla padronizada,estado_origem_time_casa,SP / RJ,SP/RJ,12
+sigla padronizada,estado_origem_time_casa,PB / RN,PB/RN,8
+sigla padronizada,estado_origem_time_visitante,PB / RN,PB/RN,6
+sigla padronizada,estado_origem_time_visitante,SP / RJ,SP/RJ,4
+sigla padronizada,estado_origem_time_visitante,sp,SP,2
+sigla padronizada,estado_origem_time_visitante,BA / MG,BA/MG,2
+sigla padronizada,estado_origem_time_casa,BA / MG,BA/MG,2
+sigla padronizada,estado_origem_time_casa,SC / PR,SC/PR,2
+sigla padronizada,estado,mg,MG,1
+sigla padronizada,estado_origem_time_visitante,taw,TAW,1
+sigla padronizada,estado_origem_time_visitante,pr,PR,1
+sigla padronizada,estado_origem_time_visitante,´SP,SP,1
+sigla padronizada,estado_origem_time_visitante,SC / PR,SC/PR,1
+sigla padronizada,estado,SP/,SP,1
+grafia repetida ou trocada na planilha,time,Leões da Paraisópolis,Leões de Paraisópolis,1
+grafia repetida ou trocada na planilha,time,Tornados Indaiatuba Indaiatuba,Tornados Indaiatuba,1
+na final do BR XV Feminino de 2022 a seleção estava sem o nome completo,time,Centro-Oeste,Seleção Centro-Oeste,1
+na final do BR XV Feminino de 2022 a seleção estava sem o nome completo,time,SP Vale,Seleção SP Vale,2
+na final do BR XV Feminino de 2022 a seleção estava sem o nome completo,time,Rio Grande do Sul,Seleção RS,1
+"Brasileiro 1ª divisão de 2017: 7 rodadas na 1ª fase e quartas de final em 02/09",fase,Semifinal,1a fase,3
+"Brasileiro 1ª divisão de 2017: 7 rodadas na 1ª fase e quartas de final em 02/09",fase,Quartas de final,1a fase,1
+"Brasileiro 1ª divisão de 2017: 7 rodadas na 1ª fase e quartas de final em 02/09",fase,1a fase,Quartas de final,2
+"Brasileiro 1ª divisão de 2017: 7 rodadas na 1ª fase e quartas de final em 02/09",fase,Semifinal,Quartas de final,1
+"o Serra virou Serra Gaúcha em 2017, na fusão com o Caxias",time,Serra,Serra Gaúcha,4
+"time da Bahia, diferente do Caxias do Rio Grande do Sul",time,Caxias,Caxias (BA),8
