@@ -68,7 +68,7 @@ Ano,campeonato,equipes,tipo,modalidade,gênero,categoria,campeão,observação
 1972,Taça Beilby Alston,Seleções estaduais,Union,XV,Masculino,Adulto,SP,
 1972,Brasileiro - 1ª divisão,Clubes,Union,XV,Masculino,Adulto,Clube Universitário de São Paulo,
 1972,Brasileiro - 2ª divisão,Clubes,Union,XV,Masculino,Adulto,Engenharia Mackenzie,"Engenharia Mackenzie, na época chamado apenas de Mackenzie"
-1972,Brasileiro - 3ª divisão,Clubes,Union,XV,Masculino,Adulto,Escola Técnica,Conforme o resumo da URB de 1972
+1972,Brasileiro - 3ª divisão,Clubes,Union,XV,Masculino,Adulto,Federal,Conforme o resumo da URB de 1972
 1972,Torneio Seven-a-side Interclubes,Clubes,Union,Seven,Masculino,Adulto,Medicina,Conforme o resumo da URB de 1972
 1972,Torneio Seven-a-side Internacionalidades,Seleções de imigrantes,Union,Seven,Masculino,Adulto,Argentina I (Imigrantes),Conforme o resumo da URB de 1972
 1972,Paulista Universitário - 1a divisão,Universidades,Union,XV,Masculino,Adulto,Medicina USP,Conforme o resumo da URB de 1972
@@ -83,7 +83,7 @@ Ano,campeonato,equipes,tipo,modalidade,gênero,categoria,campeão,observação
 1974,Brasileiro - 2ª divisão,Clubes,Union,XV,Masculino,Adulto,Niterói,
 1974,Brasileiro - 1ª divisão,Clubes,Union,XV,Masculino,Adulto,Pasteur,O título brasileiro de 1974 foi dividido entre SPAC e Pasteur
 1974,Torneio Seven-a-side Interclubes,Clubes,Union,Seven,Masculino,Adulto,Medicina,Conforme o resumo da ABR de 1974
-1974,Olimpíada Infanto-Juvenil da Cidade de São Paulo,Escolas,Union,XV,Masculino,Sub 18,Escola Técnica,Conforme o resumo da ABR de 1974
+1974,Olimpíada Infanto-Juvenil da Cidade de São Paulo,Escolas,Union,XV,Masculino,Sub 18,Federal,Conforme o resumo da ABR de 1974
 1975,Taça Beilby Alston,Seleções estaduais,Union,XV,Masculino,Adulto,SP,
 1975,Brasileiro - 1ª divisão,Clubes,Union,XV,Masculino,Adulto,SPAC,
 1975,Brasileiro - 2ª divisão,Clubes,Union,XV,Masculino,Adulto,SPAC B,
@@ -92,7 +92,7 @@ Ano,campeonato,equipes,tipo,modalidade,gênero,categoria,campeão,observação
 1975,Paulista Colegial,Escolas,Union,XV,Masculino,Sub 15,Liceu Pasteur,Conforme o resumo da ABR de 1975
 1975,Paulista Colegial,Escolas,Union,XV,Masculino,Sub 18,Colégio Santa Cruz,Conforme o resumo da ABR de 1975
 1975,Olimpíada Infanto-Juvenil da Cidade de São Paulo,Escolas,Union,XV,Masculino,Sub 15,Liceu Pasteur,Conforme o resumo da ABR de 1975
-1975,Olimpíada Infanto-Juvenil da Cidade de São Paulo,Escolas,Union,XV,Masculino,Sub 18,Escola Técnica,Conforme o resumo da ABR de 1975
+1975,Olimpíada Infanto-Juvenil da Cidade de São Paulo,Escolas,Union,XV,Masculino,Sub 18,Federal,Conforme o resumo da ABR de 1975
 1976,Taça Beilby Alston,Seleções estaduais,Union,XV,Masculino,Adulto,RJ,
 1976,Brasileiro - 1ª divisão,Clubes,Union,XV,Masculino,Adulto,SPAC,O título brasileiro de 1976 foi dividido entre SPAC e Niterói
 1976,Brasileiro - 1ª divisão,Clubes,Union,XV,Masculino,Adulto,Niterói,O título brasileiro de 1976 foi dividido entre SPAC e Niterói
@@ -147,8 +147,7 @@ Ano,campeonato,equipes,tipo,modalidade,gênero,categoria,campeão,observação
 1980,Brasileiro - 1ª divisão,Clubes,Union,XV,Masculino,Adulto,Alphaville,
 1980,Brasileiro - 2ª divisão,Clubes,Union,XV,Masculino,Adulto,FEI,
 1980,Paulista - 1a divisão,Clubes,Union,XV,Masculino,Adulto,Alphaville,
-1980,Fluminense,Clubes,Union,XV,Masculino,Adulto,Guanabara,O título fluminense de 1980 foi dividido entre Guanabara e Niterói
-1980,Fluminense,Clubes,Union,XV,Masculino,Adulto,Niterói,O título fluminense de 1980 foi dividido entre Guanabara e Niterói
+1980,Fluminense,Clubes,Union,XV,Masculino,Adulto,Guanabara,
 1980,Paulista - 2a divisão,Clubes,Union,XV,Masculino,Adulto,FEI,Conforme o resumo da ABR de 1980
 1980,Paulista - Aspirantes,Clubes,Union,XV,Masculino,Adulto,Medicina B,Conforme o resumo da ABR de 1980
 1980,Taça São Paulo,Clubes,Union,XV,Masculino,Adulto,SPAC,Conforme o resumo da ABR de 1980
